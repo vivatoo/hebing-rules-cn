@@ -1,0 +1,30 @@
+{
+  "generated": "2026-12-04 15:27:06 UTC+8",
+  "profile": "cn-oisd",
+  "sources": [
+    {
+      "name": "oisd small",
+      "url": "https://small.oisd.nl/"
+    },
+    {
+      "name": "anti-AD",
+      "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt"
+    },
+    {
+      "name": "AWAvenue Ads Rule",
+      "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+    }
+  ],
+  "oisd_china_subset": 1975,
+  "oisd_foreign_dropped": 62016,
+  "carrier_excluded": 9,
+  "china_baseline_domains": 110088,
+  "input_rules": 100967,
+  "duplicate_across_lists": 2021,
+  "covered_by_parent_domain": 386,
+  "dead_under_exception": 3,
+  "wildcard_dropped": 1,
+  "output_rules": 100577,
+  "final_domains": 100467,
+  "output_file": "adblock-cn.txt"
+}
