@@ -2,9 +2,9 @@
 ! Title: Merged China · oisd small(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。oisd small 仅取 .cn 域与命中中国域名清单的部分，海外长尾与运营商域名全部排除；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-07 04:57:29 UTC+8
+! Generated: 2026-12-07 16:59:32 UTC+8
 ! Rules: 101219
-! oisd: 原始 64681 条 → 保留中国相关 1975 条
+! oisd: 原始 64757 条 → 保留中国相关 1975 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - oisd small: https://small.oisd.nl/
