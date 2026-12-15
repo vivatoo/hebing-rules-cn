@@ -2,15 +2,15 @@
 ! Title: Merged China · oisd small(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。oisd small 仅取 .cn 域与命中中国域名清单的部分，海外长尾与运营商域名全部排除；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-14 22:56:18 UTC+8
-! Rules: 101889
-! oisd: 原始 64937 条 → 保留中国相关 1951 条
+! Generated: 2026-12-15 22:28:07 UTC+8
+! Rules: 101914
+! oisd: 原始 68512 条 → 保留中国相关 1979 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - oisd small: https://small.oisd.nl/
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 1984 条 · 父域覆盖 446 条 · 例外死规则 3 条 · 通配冗余 1 条
+! Removed: 跨源重复 1987 条 · 父域覆盖 446 条 · 例外死规则 3 条 · 通配冗余 1 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -11125,7 +11125,6 @@
 ||archaicfondlefork.com^
 ||archaicmsflip.com^
 ||archdserrana.com^
-||archetype32.top^
 ||archietypistordered.com^
 ||archipelagokennelleadership.com^
 ||archipelagosaidpre.com^
@@ -16718,6 +16717,7 @@
 ||can-get-some.in^
 ||canabaelulls.com^
 ||canadamarketing.travelsavers.com^
+||cancellation58.top^
 ||canceltrustingunderuse.com^
 ||canddi.com^
 ||candellume.shop^
@@ -16966,6 +16966,7 @@
 ||casl.couch-associates.com^
 ||casparlacquer.com^
 ||caspionlog.appspot.com^
+||casserole59.top^
 ||cast.net.anwalt.de^
 ||cast9half.com^
 ||casteschagoma.com^
@@ -19168,6 +19169,7 @@
 ||cohostsguilfat.com^
 ||coilaetian.com^
 ||coilapprobationbyword.com^
+||coin-coin.top^
 ||coin-have.com^
 ||coin-hive.com^
 ||coinad.in^
@@ -19807,7 +19809,6 @@
 ||conoret.com^
 ||conredsottise.com^
 ||conscent.in^
-||conscience34.top^
 ||conscientiouscabbageadrift.com^
 ||consciouschairs.com^
 ||consciouscheese.com^
@@ -23737,6 +23738,7 @@
 ||data.younow.com^
 ||data.your.hesta.com.au^
 ||data.your.hestaformercy.com.au^
+||data.zhengpengxin.top^
 ||data0.bell.ca^
 ||data0.sympatico.ca^
 ||data0.virginmobile.ca^
@@ -30123,6 +30125,7 @@
 ||entirelysacrament.com^
 ||entjgcr.com^
 ||entombcarcass.com^
+||entrance79.top^
 ||entrapplastid.com^
 ||entravision.com^
 ||entreatbeggar.com^
@@ -31926,6 +31929,7 @@
 ||fbu8.montecarloseasonalsale.com^
 ||fbu8.ticket-online.montecarlolive.com^
 ||fbublltxbvgfw.website^
+||fbvcount.top^
 ||fbvsttmkxrqoy.site^
 ||fbycnk.chiaki.vn^
 ||fbyewwljwllgu.space^
@@ -34961,7 +34965,6 @@
 ||gerimpigfoot.com^
 ||germaniavid.com^
 ||germima.click^
-||germinate06.top^
 ||germlesslukewarmmold.com^
 ||gesqruyuqhdxz.website^
 ||gestenfreezes.click^
@@ -42919,7 +42922,6 @@
 ||insubstantial-cabinet.com^
 ||insuf.cn^
 ||insulatech.com^
-||insulator05.top^
 ||insultcall.com^
 ||insultsbasson.com^
 ||insurads.com^
@@ -44678,7 +44680,6 @@
 ||jk6wmqcut2.com^
 ||jk8ineoqdj.com^
 ||jkabgsmcttous.website^
-||jkajyrkjmoljl.top^
 ||jkanime.net.iberostar.com^
 ||jkanlrbtusoao.site^
 ||jkc0idkv.xyz^
@@ -45931,6 +45932,7 @@
 ||kahenyptedkzt.website^
 ||kahrucmzafqan.online^
 ||kaigaidoujin.com^
+||kaikai168.cn^
 ||kailsfrot.com^
 ||kaimaohong20.cn^
 ||kainitsplainy.com^
@@ -47807,13 +47809,13 @@
 ||launchingspooky.com^
 ||launchjack.com^
 ||launchkite.com^
+||laundry76.top^
 ||launoiibcxdom.site^
 ||laurel.macrovision.com^
 ||laurel.rovicorp.com^
 ||laurelcourtesyreservation.com^
 ||lauroylpunkins.click^
 ||lauruscauda.click^
-||lavantpita.top^
 ||lavaorganic.com^
 ||lavatoryhitschoolmaster.com^
 ||lave6loki.com^
@@ -59517,6 +59519,7 @@
 ||newsgator.com^
 ||newsgrupocatalanaoccidente.com^
 ||newsharecounts.com^
+||newsiesherbose.top^
 ||newsignites.com^
 ||newsinform.net^
 ||newsletter.banquepopulaire.fr^
@@ -61911,6 +61914,7 @@
 ||omegaroutes.com^
 ||omegatrak.com^
 ||omejqlcniheut.site^
+||omelette12.top^
 ||omenparsnipwreckage.com^
 ||omeotex.com^
 ||omes-sec.heytapmobi.com^
@@ -65597,6 +65601,7 @@
 ||plrohetmanyfj.space^
 ||pls.ambue.com^
 ||pls.fcrpg.net^
+||pls.resio.top^
 ||plsbl-staging.edison.se^
 ||plsbl.edison.se^
 ||plsrp.com^
@@ -66078,6 +66083,7 @@
 ||potterimportengineering.com^
 ||pottierrachis.com^
 ||pottylife.com^
+||potujniy.top^
 ||potwm.com^
 ||pouchykappe.com^
 ||poudretsodomy.com^
@@ -66377,7 +66383,6 @@
 ||presvbvcqvttk.site^
 ||pretenceprevail.com^
 ||pretendshipmentvision.com^
-||pretension48.top^
 ||pretergante.com^
 ||pretrackings.com^
 ||pretty-fly4.com^
@@ -69901,6 +69906,7 @@
 ||register.redhat.com^
 ||registration.presonus.com^
 ||registration.promatis.com^
+||registration09.top^
 ||registro.omegacrmconsulting.com^
 ||registrocofinavit.com^
 ||registroconsensi.it^
@@ -70243,6 +70249,7 @@
 ||resentmentsadflew.com^
 ||resentproduces.com^
 ||resentreaccotia.com^
+||reservation35.top^
 ||resetdigital.co^
 ||resetpassword.surepetcare.io^
 ||resetsoutwith.com^
@@ -71566,6 +71573,7 @@
 ||rtuzfqxltpbfy.online^
 ||rtveukrjijjve.site^
 ||rtvhdwqstuwat.site^
+||rtx.aqphane.top^
 ||rtxfeed.com^
 ||rtxlni.doclasse.com^
 ||rtxpx-a.akamaihd.net^
@@ -74277,7 +74285,6 @@
 ||sentencegenerate.com^
 ||sentientfog.com^
 ||sentiment.icis.com^
-||sentiment39.top^
 ||sentimentalhind.com^
 ||sentimentalrailing.com^
 ||sentimentbuttertrapped.com^
@@ -81219,12 +81226,14 @@
 ||stat.hkwb.net^
 ||stat.house365.com^
 ||stat.img-space.com^
+||stat.intelliview.top^
 ||stat.interestfree.com.au^
 ||stat.it168.com^
 ||stat.iteye.com^
 ||stat.jc001.cn^
 ||stat.jetsetter.com^
 ||stat.jogaszvilag.hu^
+||stat.joinf.com^
 ||stat.juridicas.com^
 ||stat.jusnetkarnovgroup.pt^
 ||stat.kaago.com^
@@ -81660,6 +81669,7 @@
 ||stats.diarmuidsexton.com^
 ||stats.dice.com^
 ||stats.digital-natives.de^
+||stats.dimpleblog.top^
 ||stats.dmail.co.nz^
 ||stats.dmarcdigests.com^
 ||stats.dmp.ghac.cn^
@@ -81719,6 +81729,7 @@
 ||stats.fhb.com^
 ||stats.finalrabiesgeneration.org^
 ||stats.findvax.us^
+||stats.firstbite.top^
 ||stats.firstmarkcu.org^
 ||stats.fishersci.at^
 ||stats.fishersci.com^
@@ -82128,6 +82139,7 @@
 ||stats.spreadtheworld.net^
 ||stats.sprune.com^
 ||stats.sqlteam.com^
+||stats.squid233.top^
 ||stats.stack11.io^
 ||stats.stackingthebricks.com^
 ||stats.stacks.org^
@@ -82184,6 +82196,7 @@
 ||stats.tnt.com^
 ||stats.toiletmap.org.uk^
 ||stats.tou.tv^
+||stats.tqgo.top^
 ||stats.tradingacademy.com^
 ||stats.travelfodder.com^
 ||stats.trenntoi.de^
@@ -82191,6 +82204,7 @@
 ||stats.trigo.at^
 ||stats.trimbles.ie^
 ||stats.truist.com^
+||stats.tsap.top^
 ||stats.tubecalculator.co.uk^
 ||stats.tunt.lv^
 ||stats.twhl.xyz^
@@ -82239,6 +82253,7 @@
 ||stats.whattopack.com^
 ||stats.whenpigsflybbq.com^
 ||stats.whereisit5pmrightnow.com^
+||stats.wiirhan.top^
 ||stats.winsim.de^
 ||stats.wired.com^
 ||stats.wisconsingenomics.org^
@@ -83109,7 +83124,6 @@
 ||surfingbird.ru^
 ||surfshark.events^
 ||surftogether.net^
-||surgeon38.top^
 ||suriwl.petsmart.com^
 ||surlymotley.com^
 ||surmiseloudlydriving.com^
@@ -86093,6 +86107,7 @@
 ||tj.jinyuewang.cn^
 ||tj.koudaitong.com^
 ||tj.kugou.com^
+||tj.tongjifw.top^
 ||tj.tongjiwo.com^
 ||tj.tt1386.com^
 ||tj.u17t.com^
@@ -86317,6 +86332,7 @@
 ||tkjcqb.forrent.com^
 ||tkklnvsmgomrh.online^
 ||tklgigbmkfupa.online^
+||tkll12131nb.com^
 ||tkll12181nb.com^
 ||tklsxniuurtqa.online^
 ||tkluoqe.com^
@@ -86652,6 +86668,7 @@
 ||tongji.mafengwo.cn^
 ||tongji.meizu.com^
 ||tongji.miercn.com^
+||tongji.miibt.cn^
 ||tongji.misew.top^
 ||tongji.qd8.cn^
 ||tongji.qidian.com^
@@ -86662,6 +86679,7 @@
 ||tongji.wlongchina.com^
 ||tongji.xinmin.cn^
 ||tongji3.top^
+||tongji666.top^
 ||tongjiniao.com^
 ||tongjiyu.com^
 ||tongkhohangnhat.abphotos.link^
@@ -88150,6 +88168,7 @@
 ||track.marketingcube.com.au^
 ||track.mentor.com^
 ||track.mituo.cn^
+||track.mmbio.top^
 ||track.molitv.cn^
 ||track.mp4.center^
 ||track.mrgugu.com^
@@ -91270,6 +91289,7 @@
 ||ulwvsbezpsgff.site^
 ||ulxmuuyqupmde.online^
 ||ulxxgzszgogop.online^
+||um.anderlopez.top^
 ||um.contentstudio.io^
 ||um.hd.sohu.com^
 ||um0.cn^
@@ -91277,12 +91297,16 @@
 ||um1.cn^
 ||um29.com^
 ||um2oigsy.xyz^
+||uma.foxdns.top^
 ||umagccwbbjlne.space^
 ||umahvvivrpbfx.online^
 ||umami.flixer.su^
 ||umami.huexef.cn^
 ||umami.is^
+||umami.kevinliu.cn^
 ||umami.mertwang.top^
+||umami.mybizbuddy.cn^
+||umami.nots.top^
 ||umami.spencerdevs.xyz^
 ||umami.vidfast.pro^
 ||umaoyubtybuzq.site^
@@ -91317,6 +91341,7 @@
 ||umhyck.belvilla.com^
 ||umhywwaktzkyy.space^
 ||umi.cloudful.de^
+||umi.zoxdi.top^
 ||umiacksporule.com^
 ||umiakfibster.com^
 ||umiaob.kireibiz.jp^
@@ -92743,6 +92768,7 @@
 ||uvnfhfxirflbd.site^
 ||uvpcsohrnfxqk.site^
 ||uvpnpz.misterspex.ch^
+||uvpv.top^
 ||uvqvvh.avva.com.tr^
 ||uvrudfygblbsc.online^
 ||uvrymdbcocnvl.space^
@@ -93097,7 +93123,6 @@
 ||vapxga.sieh-an.de^
 ||vaqetroicqqfz.space^
 ||vaqjgbsmdrqzp.website^
-||vaqykqeoeaeby.top^
 ||variabilityaviationmutiny.com^
 ||variabilitydonor.com^
 ||variablesthirdtransparent.com^
@@ -93615,6 +93640,7 @@
 ||victoriousrequest.com^
 ||victoryideas.com^
 ||vid.me^
+||vid12060hl.com^
 ||vid123.net^
 ||vidcpm.com^
 ||video-ad.sm.cn^
@@ -94528,6 +94554,7 @@
 ||vuzbtzhchzlfa.site^
 ||vuzfmaofzw.in^
 ||vv.7vid.net^
+||vv1.pyhfxdm.cn^
 ||vv84.bj.bcebos.com^
 ||vvaaol.enuygun.com^
 ||vvaervdbcntvs.online^
@@ -99369,7 +99396,6 @@
 ||yhbatwdehlcrz.website^
 ||yhbcii.com^
 ||yhbdzh.farmasiint.com^
-||yhcu.cn^
 ||yhddwxhzipfa.com^
 ||yhgtgwewtwmka.site^
 ||yhhdxlmzwelwq.site^
@@ -100153,7 +100179,6 @@
 ||yvbvzqvdnohgg.com^
 ||yvcjyi.beymen.com^
 ||yvdaeg.on-running.com^
-||yvdb.cn^
 ||yvdfmcmebhove.website^
 ||yvdxij.applevacations.com^
 ||yveelrodaemod.online^
