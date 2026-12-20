@@ -2,15 +2,15 @@
 ! Title: Merged China · oisd small(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。oisd small 仅取 .cn 域与命中中国域名清单的部分，海外长尾与运营商域名全部排除；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-20 05:43:07 UTC+8
-! Rules: 103587
-! oisd: 原始 69424 条 → 保留中国相关 1976 条
+! Generated: 2026-12-20 13:41:14 UTC+8
+! Rules: 103593
+! oisd: 原始 69647 条 → 保留中国相关 1985 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - oisd small: https://small.oisd.nl/
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 1994 条 · 父域覆盖 446 条 · 例外死规则 3 条 · 通配冗余 1 条
+! Removed: 跨源重复 1997 条 · 父域覆盖 446 条 · 例外死规则 3 条 · 通配冗余 1 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -10883,6 +10883,7 @@
 ||appadhoc.net^
 ||appads.com^
 ||appanalysis.banggood.com^
+||apparatus49.top^
 ||apparatusvoyage.com^
 ||appboy.com^
 ||appboy.eu^
@@ -17213,6 +17214,7 @@
 ||catalogcake.com^
 ||catalogs.printplace.com^
 ||cataloguedelay.com^
+||catalysis39.top^
 ||catawbacalling.com^
 ||catbaparadisehotel.com.vn^
 ||catchesbaiza.com^
@@ -24896,6 +24898,7 @@
 ||derelictbookstorebilly.com^
 ||deridenightingalepartial.com^
 ||derideskid.com^
+||derivative10.top^
 ||derwqryqvgrtp.online^
 ||desaltssakers.com^
 ||descarga.veikul.com^
@@ -40507,6 +40510,7 @@
 ||hydagepedicle.com^
 ||hydra.alibaba.com^
 ||hydraconcept.com^
+||hydrocarbon77.top^
 ||hydroidcheth.com^
 ||hyemeayunbfwv.site^
 ||hyeorg.gmarket.co.kr^
@@ -66026,6 +66030,7 @@
 ||pipeopal.com^
 ||piper.amocrm.ru^
 ||pipetmosette.com^
+||pipette22.top^
 ||pipeycashibo.com^
 ||piplnlkmoandbq.com^
 ||pippio.com^
@@ -95534,6 +95539,7 @@
 ||vmkcgpjvhfifb.space^
 ||vmkcrlvtprhfa.online^
 ||vmkebqorunsod.site^
+||vmkp.cn^
 ||vmkxwzvxlexlm.site^
 ||vmm-satellite1.com^
 ||vmmcdn.com^
