@@ -2,15 +2,15 @@
 ! Title: Merged China · oisd small(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。oisd small 仅取 .cn 域与命中中国域名清单的部分，海外长尾与运营商域名全部排除；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-20 13:41:14 UTC+8
-! Rules: 103593
-! oisd: 原始 69647 条 → 保留中国相关 1985 条
+! Generated: 2026-12-20 20:53:48 UTC+8
+! Rules: 103587
+! oisd: 原始 68835 条 → 保留中国相关 1971 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - oisd small: https://small.oisd.nl/
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 1997 条 · 父域覆盖 446 条 · 例外死规则 3 条 · 通配冗余 1 条
+! Removed: 跨源重复 1989 条 · 父域覆盖 446 条 · 例外死规则 3 条 · 通配冗余 1 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -4666,7 +4666,6 @@
 ||abdncdbuocpvf.space^
 ||abdpac.williamsshoes.com.au^
 ||abdrjm.eurostarshotels.de^
-||abds.pingpingw.com^
 ||abeacon.cn^
 ||abeacon.com^
 ||abedfufmbzbyp.space^
@@ -5007,7 +5006,6 @@
 ||ac00qmnjz.com^
 ||ac0vjhnpp.com^
 ||ac1.786ip.com^
-||ac1.pingpingw.com^
 ||ac173c41a1.com^
 ||ac3.msn.com^
 ||ac6c7fdc34.com^
@@ -57712,7 +57710,6 @@
 ||mimg.126.net^
 ||mimicbeeralb.com^
 ||mimilcnf.pro^
-||mimosaavior.top^
 ||mimosamajor.com^
 ||minanjiaoyu.com^
 ||minasmantas.com^
@@ -69492,7 +69489,6 @@
 ||qq.guansenff.cn^
 ||qq.hixili.top^
 ||qq167.com^
-||qq2tdd0xx.com^
 ||qq4g.cn^
 ||qq61.com^
 ||qq937.com^
@@ -70979,7 +70975,6 @@
 ||refoundpeletre.com^
 ||refpa.top^
 ||refpa4293501.top^
-||refpa47525.top^
 ||refpahrwzjlv.top^
 ||refpakrtsb.top^
 ||refpasrasw.world^
@@ -101933,7 +101928,6 @@
 ||yxshiybpbfpbi.site^
 ||yxslciizhhers.website^
 ||yxtmums.com^
-||yxwg21lyyn.com^
 ||yxwjlwthdrxb.com^
 ||yxwwyxmpowqnm.space^
 ||yxxuyo.nintendo.co.za^
