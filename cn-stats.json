@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22 22:39:27 UTC+8",
+  "generated": "2026-12-23 07:34:41 UTC+8",
   "profile": "cn-oisd",
   "sources": [
     {
@@ -16,15 +16,15 @@
     }
   ],
   "oisd_china_subset": 1966,
-  "oisd_foreign_dropped": 67316,
+  "oisd_foreign_dropped": 67389,
   "carrier_excluded": 9,
-  "china_baseline_domains": 108584,
-  "input_rules": 104037,
-  "duplicate_across_lists": 1984,
+  "china_baseline_domains": 108537,
+  "input_rules": 105010,
+  "duplicate_across_lists": 1987,
   "covered_by_parent_domain": 446,
   "dead_under_exception": 3,
   "wildcard_dropped": 1,
-  "output_rules": 103587,
-  "final_domains": 103477,
+  "output_rules": 104560,
+  "final_domains": 104451,
   "output_file": "adblock-cn.txt"
 }
