@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23 07:34:41 UTC+8",
+  "generated": "2026-12-23 14:35:24 UTC+8",
   "profile": "cn-oisd",
   "sources": [
     {
@@ -16,7 +16,7 @@
     }
   ],
   "oisd_china_subset": 1966,
-  "oisd_foreign_dropped": 67389,
+  "oisd_foreign_dropped": 67511,
   "carrier_excluded": 9,
   "china_baseline_domains": 108537,
   "input_rules": 105010,
