@@ -2,15 +2,15 @@
 ! Title: Merged China · oisd small(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。oisd small 仅取 .cn 域与命中中国域名清单的部分，海外长尾与运营商域名全部排除；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-24 14:46:33 UTC+8
-! Rules: 104560
-! oisd: 原始 69759 条 → 保留中国相关 1966 条
+! Generated: 2026-12-25 03:16:05 UTC+8
+! Rules: 104533
+! oisd: 原始 69694 条 → 保留中国相关 1938 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - oisd small: https://small.oisd.nl/
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 1987 条 · 父域覆盖 446 条 · 例外死规则 3 条 · 通配冗余 1 条
+! Removed: 跨源重复 1983 条 · 父域覆盖 449 条 · 例外死规则 3 条 · 通配冗余 1 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -5138,7 +5138,6 @@
 ||acheworry.com^
 ||achggnfnubxum.online^
 ||achievablecpmrevenue.com^
-||achievement44.top^
 ||achvlsrxdatxn.online^
 ||achxelqnpdlsk.site^
 ||acibgrucxulrh.space^
@@ -7743,7 +7742,6 @@
 ||agelzcxqccfxo.space^
 ||agency-adv.ozon.ru^
 ||agency2.ru^
-||agency23.top^
 ||agency360.io^
 ||agencybriefly.com^
 ||agencyrearrangepasture.com^
@@ -13142,7 +13140,6 @@
 ||bashfulaudit.com^
 ||bashlykmarkman.com^
 ||bashnourish.com^
-||basically97.top^
 ||basicallyspacecraft.com^
 ||basicmeet.com^
 ||basicstat.com^
@@ -17102,7 +17099,6 @@
 ||capablescarf.me^
 ||capabletonight.com^
 ||capaciousdrewreligion.com^
-||capacity88.top^
 ||capacitygrid.com^
 ||capcap621.cn^
 ||capefast.com^
@@ -17864,7 +17860,6 @@
 ||ceqspqzcifqhg.online^
 ||cequalabfzofp.online^
 ||ceremonioustakeintoaccountcustomer.com^
-||ceremony79.com^
 ||ceremonyjogglecling.com^
 ||cerezgo.com^
 ||ceriashabub.com^
@@ -18031,7 +18026,6 @@
 ||chaintopdom.nl^
 ||chaipoodrort.com^
 ||chaireggnog.com^
-||chairman69.top^
 ||chairscrack.com^
 ||chairsdonkey.com^
 ||chaiserhyme.com^
@@ -25469,7 +25463,6 @@
 ||dialogue.mazda.si^
 ||dialogue.mazda.sk^
 ||dialogue.nl.mazda.be^
-||dialogue32.com^
 ||diamages.carte-gr.total.fr^
 ||diamatpaiwari.com^
 ||dian500.com^
@@ -25878,7 +25871,6 @@
 ||disconnectran.com^
 ||discontentcocoamatters.com^
 ||discopond.com^
-||discount63.top^
 ||discountminds.com^
 ||discountplacidlysymphony.com^
 ||discourageabjure.com^
@@ -32002,7 +31994,6 @@
 ||extrawatch.com^
 ||extreme-dm.com^
 ||extreme-ip-lookup.com^
-||extremely58.top^
 ||extremereach.io^
 ||extroverted-election.com^
 ||extrovertedreflection.pro^
@@ -36641,7 +36632,6 @@
 ||gnczi.cn^
 ||gnddsiyjqyqem.website^
 ||gnddthnvmzhdo.site^
-||gndrzx.cn^
 ||gnefzpcdskw.com^
 ||gneissimmoved.com^
 ||gnekyjsaprdhg.site^
@@ -38647,7 +38637,6 @@
 ||harman.epoise.com^
 ||harmantest.epoise.com^
 ||harmful-package.com^
-||harmful26.top^
 ||harmfulnow.com^
 ||harmless-prior.pro^
 ||harmlesstranquilizer.com^
@@ -43893,7 +43882,6 @@
 ||insteadjell.com^
 ||insteadmodification.com^
 ||insticator.com^
-||institution2.com^
 ||instore.biz^
 ||instreamatic.com^
 ||instreamvideo.ru^
@@ -43911,7 +43899,6 @@
 ||insurance.leads360.com^
 ||insurance.thehullgroup.com^
 ||insurance.velocify.com^
-||insurance55.top^
 ||insuranceobscure.com^
 ||inswellbathes.com^
 ||int-shares.ri.la^
@@ -61124,7 +61111,6 @@
 ||nhnazx.outdoorlook.co.uk^
 ||nhnehvef.icu^
 ||nhnkhosypgwvh.site^
-||nhnsoh.cn^
 ||nhomgluxrcotw.space^
 ||nhonnlvjebaid.site^
 ||nhoqrtfmogwxp.online^
@@ -61283,7 +61269,6 @@
 ||niuaniua.com^
 ||niueiqsndsbcz.space^
 ||niuer-req.xy.huijitrans.com^
-||niuk12020gi.com^
 ||niux88.com^
 ||niwazaqmk.com^
 ||niwbfegywzijk.space^
@@ -61821,7 +61806,6 @@
 ||npfbhhacnbios.space^
 ||npfnnmbcuotel.website^
 ||npfxfpejvarjn.online^
-||npgjij.cn^
 ||nphpfgdf.com^
 ||nphxtgyzxotgf.online^
 ||npilkasacdu.in^
@@ -64622,7 +64606,6 @@
 ||ovenbifaces.cam^
 ||overbidsettingunderfeed.com^
 ||overboardbilingual.com^
-||overcoat55.top^
 ||overconfidentfood.com^
 ||overcrowdsillyturret.com^
 ||overdates.com^
@@ -67679,7 +67662,6 @@
 ||posgrados.unisabana.edu.co^
 ||posicionamientonatural.es^
 ||position.dftoutiao.com^
-||position66.top^
 ||positionduplicatehandwriting.com^
 ||positiveankle.com^
 ||positivebonnet.info^
@@ -68938,7 +68920,6 @@
 ||purpose.maxizoo.fr^
 ||purpose.maxizoo.ie^
 ||purpose.maxizoo.pl^
-||purpose36.com^
 ||purposelyhandful.com^
 ||purposeopinion.com^
 ||purposepipe.com^
@@ -75169,7 +75150,6 @@
 ||sch-alt-91.com^
 ||sch-crt-91.com^
 ||schavstandan.click^
-||schedule77.top^
 ||schedulerationally.com^
 ||scheduling.qualifi.hr^
 ||schemaleap1.com^
@@ -76815,7 +76795,6 @@
 ||shinystat.com^
 ||shinystat.it^
 ||shinywoman.pro^
-||shipment30.top^
 ||shipmentconnectionsherbal.com^
 ||shipmentdoorwaydecade.com^
 ||shipminttracking.net^
@@ -84736,7 +84715,6 @@
 ||stts.swisshranalytics.ch^
 ||sttzvhrjklope.website^
 ||stubblepannery.com^
-||stubborn80.top^
 ||stubbornpianist.com^
 ||stuckashespassion.com^
 ||studads.com^
@@ -84943,7 +84921,6 @@
 ||suicidalruse.com^
 ||suiformsaiyids.click^
 ||suitablecondemntin.com^
-||suitcase890.top^
 ||suitedeatercrutch.com^
 ||sujev.cn^
 ||sujgsrsppqoij.site^
@@ -91375,7 +91352,6 @@
 ||travel.onlinevacationcenter.com^
 ||travel.stage.x.unikoom.com^
 ||travel.x.unikoom.com^
-||travel44.top^
 ||travelerpic.com^
 ||traveling76.com^
 ||travellingcrushslit.com^
@@ -95811,7 +95787,6 @@
 ||vhec.jhjhyn.cn^
 ||vhfdpjmfdcovi.website^
 ||vhgayoksmram.com^
-||vhgu5ivtew.com^
 ||vhhnnmhwpcyjj.space^
 ||vhiamqzkvqyhe.space^
 ||vhit.io^
@@ -96478,7 +96453,6 @@
 ||vols7feed.com^
 ||voltogruels.com^
 ||voltslanista.com^
-||volume68.top^
 ||volument.com^
 ||volumesundue.com^
 ||volumesystem.com^
@@ -100609,7 +100583,6 @@
 ||xjwhad.com^
 ||xjwkmuaaleotc.space^
 ||xjwtaasbbrhyv.site^
-||xjx11221ts.com^
 ||xjxtwlgfaopkp.online^
 ||xjxvxqfrrdszg.site^
 ||xjyzuvwjcvixx.space^
